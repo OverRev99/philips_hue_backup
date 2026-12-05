@@ -36,6 +36,8 @@ Running `backup` saves the full bridge datastore and one JSON file per section:
 
 If you do not have one yet, press the link button on the bridge and create a user with the API. See the [Hue API documentation](https://developers.meethue.com/) for details.
 
+Its easy, get the hue hub ip in your network and execute: http://192.168.3.58/api/newdeveloper 
+
 ## Configuration
 
 Set the bridge address and API key either as environment variables or in a config file.
