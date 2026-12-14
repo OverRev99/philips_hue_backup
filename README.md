@@ -40,7 +40,7 @@ Scan your network to retrieve the Hue IP. For example your ip is: 192.168.1.58 a
 
 An alternative is to load the debug cli of the bridge:
 
-The alternative is to load de API DEBUG Toll of Hue  http://192.168.1.58/debug/clip.html and once loaded type /api/newdeveloper in the URL fill and click GET to retrieve you key.
+The alternative is to load de API DEBUG Tool of Hue  http://192.168.1.58/debug/clip.html and once loaded type /api/newdeveloper in the URL fill and click GET to retrieve you key.
 
 Other alternative is 
 
