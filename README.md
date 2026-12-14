@@ -36,7 +36,13 @@ Running `backup` saves the full bridge datastore and one JSON file per section:
 
 If you do not have one yet, press the link button on the bridge and create a user with the API. See the [Hue API documentation](https://developers.meethue.com/) for details.
 
-Its easy, get the hue hub ip in your network and execute: http://192.168.3.58/api/newdeveloper 
+Scan your network to retrieve the Hue IP. For example your ip is: 192.168.1.58 and execute in a browser: http://192.168.1.58/api/newdeveloper 
+
+An alternative is to load the debug cli of the bridge:
+
+The alternative is to load de API DEBUG Toll of Hue http://192.168.3.58/debug/clip.html and once loaded type /api/newdeveloper in the URL fill and click GET to retrieve you key.
+
+Other alternative is 
 
 ## Configuration
 
@@ -47,7 +53,7 @@ Config file (recommended):
 ```bash
 mkdir -p ~/.config
 cat > ~/.config/hue-backup.env <<'EOF'
-HUE_HOST=192.168.0.0
+HUE_HOST=192.168.1.58
 HUE_KEY=your_api_key
 EOF
 chmod 600 ~/.config/hue-backup.env
@@ -56,7 +62,7 @@ chmod 600 ~/.config/hue-backup.env
 Environment variables also work, and they take precedence over the file:
 
 ```bash
-export HUE_HOST=192.168.0.0
+export HUE_HOST=192.168.1.58
 export HUE_KEY=your_api_key
 ```
 
